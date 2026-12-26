@@ -6,6 +6,23 @@ All notable changes to `phil/document-preview` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.2-alpha - 2026-12-26
+
+### Security
+
+- The scripted viewer asks for `pdfjs-dist` 6.2.108 at least, which fixes CVE-2026-16633 (GHSA-hq66-cqwq-w95j): a
+  crafted PDF could run code in the page when the scripts of PDFs are on, which this viewer never does. Versions 5 are
+  no longer accepted: the vulnerability is in the last ones, and no version 5 fixes it. **Update your importmap**, `php
+  bin/console importmap:require 'pdfjs-dist@^6.2.108'`, and serve the worker of the same version. The option
+  `isEvalSupported`, which PDF.js 6 no longer has, is gone.
+- The documentation asks for Gotenberg 9.13.0 at least: before it, a crafted document could make the server call
+  addresses of its choice. Update your server.
+
+### Changed
+
+- The development requirements take `phil/paged-media` 0.2, the minor version published on 2026-12-16, and no earlier
+  one.
+
 ## 0.1.1-alpha - 2026-12-16
 
 ### Security

@@ -1,5 +1,7 @@
 # phil/document-preview
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/document-preview/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/document-preview)
+
 **In-page preview of a document (PDF, DOCX, ODT) without downloading it.**
 
 phil/document-preview is a plain PHP library.
@@ -71,7 +73,7 @@ echo new DocumentPreviewRenderer(PreviewLabels::english(), '/assets/pdf.worker.m
 ## Requirements
 
 PHP 8.5 or later. The Gotenberg generator also needs `phil/paged-media`, `symfony/http-client`, `ext-zip` and a
-Gotenberg 9 service; the scripted viewer needs `pdfjs-dist` and Stimulus.
+Gotenberg 9.13 service; the scripted viewer needs `pdfjs-dist` 6.2.108 or later and Stimulus.
 
 ## Contributing
 

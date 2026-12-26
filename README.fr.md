@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=9dd36172fc035449fc8b3a042386f727f2c8490af9325a3d125a8891d251fd9d -->
+<!-- phil-dev source-sha256=2bcd30ca3c7f27b93193322477ad9f141483ac86de038f40b43eef33306039d8 -->
 # phil/document-preview
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/document-preview/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/document-preview)
 
 **Aperçu dans la page d'un document (PDF, DOCX, ODT) sans le télécharger.**
 
@@ -72,7 +74,8 @@ echo new DocumentPreviewRenderer(PreviewLabels::english(), '/assets/pdf.worker.m
 ## Prérequis
 
 PHP 8.5 ou une version plus récente. Le générateur Gotenberg demande aussi `phil/paged-media`, `symfony/http-client`,
-`ext-zip` et un service Gotenberg 9 ; la visionneuse scriptée demande `pdfjs-dist` et Stimulus.
+`ext-zip` et un service Gotenberg 9.13 ; la visionneuse scriptée demande `pdfjs-dist` 6.2.108 ou plus récent et
+Stimulus.
 
 ## Contribuer
 
